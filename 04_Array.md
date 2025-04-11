@@ -77,7 +77,7 @@ const tarefas = [
 ### Observações sobre a key
 - Não aparece no DOM real.
 - É apenas uma referência interna do React para ajudar na renderização eficiente.
-- Link para aprofundamento: [React: otimizando a performance (Alura+)(https://cursos.alura.com.br/course/react-otimizando-performance)]
+- Link para aprofundamento: [[React: otimizando a performance (Alura+)](https://cursos.alura.com.br/course/react-otimizando-performance)]
 ## Conclusão
 
 Utilizar `.map()` para renderizar listas em React com TypeScript torna o código mais eficiente e reativo. É uma prática essencial para projetos escaláveis, especialmente quando os dados são dinâmicos ou vêm de APIs.
